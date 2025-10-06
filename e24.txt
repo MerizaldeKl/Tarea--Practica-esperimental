@@ -1,0 +1,38 @@
+function Contar() {
+let numeros = [4, 6];
+let factoriales = [];
+
+ for (let i = 0; i < numeros.length; i++) {
+    let num = numeros[i];
+    let factorial = 1;
+
+    for (let n = 1; n <= num; n++) { 
+        factorial *= n;
+    }
+
+    factoriales.push(factorial);
+ }
+
+ alert(factoriales); 
+}
+//Algoritmo Factorial_Arreglo
+//    Definir numeros Como Arreglo de Entero
+//    Definir factoriales Como Arreglo de Entero
+//    Definir i, n, num, factorial Como Entero
+
+//    numeros ← [4, 6]
+ //   factoriales ← []
+
+//    Para i ← 1 Hasta Longitud(numeros) Hacer
+//        num ← numeros[i]
+//        factorial ← 1
+
+//        Para n ← 1 Hasta num Hacer
+//            factorial ← factorial * n
+//        FinPara
+
+ //       Agregar factorial a factoriales
+//    FinPara
+
+ //   Escribir factoriales
+//FinAlgoritmo

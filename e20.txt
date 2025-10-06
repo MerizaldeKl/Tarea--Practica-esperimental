@@ -1,0 +1,43 @@
+function Contar() {
+let numeros = [4, 8, 15, 23];
+let valor = 15;
+let encontrado = false;
+
+for (let i = 0; i < numeros.length; i++) {
+    if (numeros[i] === valor) {
+        encontrado = true;
+        break; 
+    }
+}
+
+if (encontrado) {
+    alert(`El valor ${valor} sí existe en el arreglo.`);
+} else {
+    alert(`El valor ${valor} no existe en el arreglo.`);
+}
+}
+Contar()
+//Algoritmo Buscar_Valor
+//    Definir numeros Como Arreglo de Entero
+//    Definir valor Como Entero
+//    Definir i Como Entero
+//    Definir encontrado Como Logico
+
+//    numeros ← [4, 8, 15, 23]
+ //   valor ← 15
+//    encontrado ← Falso
+
+//    Para i ← 1 Hasta Longitud(numeros) Hacer
+//        Si numeros[i] = valor Entonces
+//            encontrado ← Verdadero
+//            SalirDelPara
+ //       FinSi
+//    FinPara
+
+ //   Si encontrado = Verdadero Entonces
+//        Escribir "El valor ", valor, " sí existe en el arreglo."
+//    Sino
+//        Escribir "El valor ", valor, " no existe en el arreglo."
+//    FinSi
+//FinAlgoritmo
+

@@ -1,0 +1,25 @@
+function Contar() {
+let numeros = [2, 3, 4];
+let cubos = [];
+
+for (let i = 0; i < numeros.length; i++) {
+    cubos.push(numeros[i] ** 3); 
+}
+
+alert(cubos);
+} 
+Contar()
+//Algoritmo Cubo_Arreglo
+//    Definir numeros Como Arreglo de Entero
+//    Definir cubos Como Arreglo de Entero
+ //   Definir i Como Entero
+
+//    numeros ← [2, 3, 4]
+ //   cubos ← []
+
+//    Para i ← 1 Hasta Longitud(numeros) Hacer
+//        Agregar (numeros[i] ^ 3) a cubos
+//    FinPara
+
+//    Escribir cubos
+//FinAlgoritmo

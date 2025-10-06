@@ -1,0 +1,22 @@
+function Contar() {
+let numeros = [5, 7, 9, 3, 6];
+
+let suma = numeros[0] + numeros[1] + numeros[2] + numeros[3] + numeros[4];
+
+let promedio = suma / 5; 
+
+alert(`El promedio es ${promedio}`);
+}
+Contar()
+//Algoritmo Promedio_Manual
+//    Definir numeros Como Arreglo de Entero
+//    Definir suma, promedio Como Entero
+
+ //   numeros ← [5, 7, 9, 3, 6]
+
+//    suma ← numeros[1] + numeros[2] + numeros[3] + numeros[4] + numeros[5]
+
+//    promedio ← suma / 5
+
+//    Escribir "El promedio es ", promedio
+//FinAlgoritmo

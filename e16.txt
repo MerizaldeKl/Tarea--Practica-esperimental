@@ -1,0 +1,41 @@
+function Contar() {
+let numeros = [123, 450];
+let invertidos = []; 
+
+for (let i = 0; i < numeros.length; i++) {
+    let numCadena = numeros[i].toString(); 
+    let numInvertido = "";
+
+    for (let n = numCadena.length - 1; n >= 0; n--) {
+        numInvertido += numCadena[n]; 
+    }
+
+    invertidos.push(numInvertido); 
+  }
+alert(invertidos);
+}
+Contar()
+//Algoritmo Invertir_Numeros_Arreglo
+//    Definir numeros Como Arreglo de Entero
+//    Definir invertidos Como Arreglo de Cadena
+//    Definir i, n Como Entero
+ //   Definir numCadena, numInvertido, caracter Como Cadena
+
+//    numeros ← [123, 450]
+//    invertidos ← []
+
+//    Para i ← 1 Hasta Longitud(numeros) Hacer
+//        numCadena ← ConvertirANumeroAString(numeros[i])
+//        numInvertido ← ""
+
+//        Para n ← Longitud(numCadena) Hasta 1 Paso -1 Hacer
+//            caracter ← Subcadena(numCadena, n, 1)
+//            numInvertido ← numInvertido + caracter
+ //       FinPara
+
+ //       Agregar numInvertido a invertidos
+ //   FinPara
+
+//    Escribir invertidos
+//FinAlgoritmo
+

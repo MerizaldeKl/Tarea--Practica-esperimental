@@ -1,0 +1,31 @@
+function Contar() {
+    let n = 0;
+    let numeros = [2, 3, 6, 5, 8];
+
+    for (let i = 0; i < numeros.length; i++) {
+        if (numeros[i] % 2 !== 0) { 
+            n++; 
+        }
+    }
+
+    alert(`Cantidad de impares: ${n}`);
+}
+
+Contar();
+//Algoritmo Contar_Impares
+//    Definir numeros Como Arreglo de Entero
+//    Definir i, n Como Entero
+
+//    numeros ← [2, 3, 6, 5, 8]
+//    n ← 0
+
+//    Para i ← 1 Hasta Longitud(numeros) Hacer
+//        Si numeros[i] MOD 2 ≠ 0 Entonces
+//            n ← n + 1
+//        FinSi
+//    FinPara
+
+//    Escribir "Cantidad de impares: ", n
+//FinAlgoritmo
+
+
